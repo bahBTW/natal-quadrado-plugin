@@ -1,0 +1,96 @@
+name: TimesN
+version: 1.0.0
+main: br.dev.bahbtw.timesN.TimesN
+api-version: "1.21"
+author: bahbtw
+description: Plugin de times com cores, prefixos no chat e TAB, PvP desativado entre membros do mesmo time.
+softdepend: [LuckPerms]
+depend: [PlaceholderAPI]
+
+permissions:
+  timesn.teamset:
+    description: Permite usar /teamset
+    default: op
+  timesn.randomize:
+    description: Permite usar /aleatorizartimes
+    default: op
+  timesn.admin:
+    description: Permite usar comandos administrativos de pontos
+    default: op
+
+commands:
+  teamset:
+    description: Atribui um jogador a um time.
+    usage: /teamset <jogador> <time>
+    permission: timesn.teamset
+    permission-message: "§cApenas OPs podem usar este comando."
+  teamsync:
+    description: Sincroniza times com grupos do LuckPerms
+    usage: |
+      /teamsync <jogador>
+      /teamsync all
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
+  teamremove:
+    description: Remove jogadores de times
+    usage: |
+      /teamremove <jogador>
+      /teamremove player <jogador>
+      /teamremove team <time>
+      /teamremove clearall confirm
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  aleatorizartimes:
+    description: Aleatoriza os times de todos jogadores online.
+    usage: /aleatorizartimes
+    permission: timesn.randomize
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  aleatorizarsemtime:
+    description: Aleatoriza os times de todos jogadores online.
+    usage: /aleatorizarsemtime
+    permission: timesn.randomize
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  points:
+    description: Ver seus pontos ou de outro jogador
+    usage: /points [jogador]
+
+  addpoints:
+    description: Adiciona pontos a um jogador (pode ser negativo)
+    usage: /addpoints <jogador> <quantidade>
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  removepoints:
+    description: Remove pontos de um jogador (pode ser negativo)
+    usage: /removepoints <jogador> <quantidade>
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  setpoints:
+    description: Define pontos de um jogador (pode ser negativo)
+    usage: /setpoints <jogador> <quantidade>
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  topplayers:
+    description: Mostra o ranking de jogadores
+    usage: /topplayers [página]
+
+  teampoints:
+    description: Mostra pontos de um time específico
+    usage: /teampoints <time>
+
+  resetpoints:
+    description: Reseta todos os pontos (CUIDADO!)
+    usage: /resetpoints confirm
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
+
+  fimdodia:
+    description: Remove 100 pontos de todos os jogadores (fim do dia)
+    usage: /fimdodia confirm
+    permission: timesn.admin
+    permission-message: "§cApenas OPs podem usar este comando."
