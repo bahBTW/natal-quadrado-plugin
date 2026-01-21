@@ -33,3 +33,7 @@ handling live interaction, event logic, and real-time constraints.
 - Preventing performance issues under load
 - Communicating requirements with non-technical stakeholders
 
+## Related Projects
+
+- Score System Plugin (dependency):  
+  https://github.com/bahBTW/natal-quadrado-score-plugin
